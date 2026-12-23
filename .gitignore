@@ -1,2 +1,7 @@
 sap1
 *.vcd
+vivado/build/
+*.bit
+*.dcp
+*.jou
+*.log
